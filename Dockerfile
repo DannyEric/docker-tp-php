@@ -5,7 +5,7 @@ LABEL org.opencontainers.image.title="tp-docker-php" \
     org.opencontainers.image.description="Application pédagogique PHP Apache" 
 
 WORKDIR /var/www/html 
-COPY index.php health.php ./ 
+COPY index.php health.php info.php ./ 
 RUN chown -R www-data:www-data /var/www/html 
 
 EXPOSE 80 
