@@ -137,4 +137,4 @@ Hub, il faut adapter Compose pour référencer
 `image: rider0028/mon-app-php:<tag>` et retirer la section `build`.
 
 Pour les étapes détaillées, consulter
-[`DEPLOIEMENT.md`](DEPLOIEMENT.md).
+[`procedure-deploiement.md`](/docs/procedure-deploiement.md).
